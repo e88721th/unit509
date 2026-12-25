@@ -1,0 +1,949 @@
+[
+  {
+    "id": 1,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合用來祝賀新婚夫妻感情深厚，如同比翼鳥與比目魚？",
+    "options": ["琴瑟和鳴", "鶼鰈情深", "珠聯璧合", "鳳凰于飛"],
+    "answer": 1,
+    "explanation": "鶼鰈情深比喻夫妻情愛深厚，如同比翼鳥和比目魚。"
+  },
+  {
+    "id": 2,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭屬於「慶賀生女」的範疇？",
+    "options": ["弄璋之喜", "喜獲麟兒", "天賜石麟", "明珠入掌"],
+    "answer": 3,
+    "explanation": "明珠入掌比喻心愛的女兒，為慶賀生女之辭。"
+  },
+  {
+    "id": 3,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "古人認為夢見熊是生男孩的預兆，故常以哪一個題辭來祝賀生男？",
+    "options": ["熊夢徵祥", "弄瓦之喜", "彩鳳新雛", "添丁之喜"],
+    "answer": 0,
+    "explanation": "熊夢徵祥是古人認為生男孩的預兆。"
+  },
+  {
+    "id": 4,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭是用來祝賀夫妻恩愛到老，約定終身？",
+    "options": ["白首成約", "之子于歸", "弄璋之喜", "瓜瓞綿綿"],
+    "answer": 0,
+    "explanation": "白首成約形容夫妻約定恩愛到老。"
+  },
+  {
+    "id": 5,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "若要祝賀他人「生兒子」，下列哪一個題辭最為正確？",
+    "options": ["弄瓦徵祥", "喜獲千金", "弄璋之喜", "明珠入掌"],
+    "answer": 2,
+    "explanation": "弄璋之喜指生男；弄瓦、千金、明珠皆指生女。"
+  },
+  {
+    "id": 6,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女婿是精選所得，適合用於嫁女？",
+    "options": ["妙選東床", "神仙眷屬", "心心相印", "永結同心"],
+    "answer": 0,
+    "explanation": "妙選東床形容女方所嫁之人為精選所得。"
+  },
+  {
+    "id": 7,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "「之子于歸」這個題辭最適合用於下列哪種場合？",
+    "options": ["祝賀結婚", "祝賀生子", "祝賀嫁女", "祝賀訂婚"],
+    "answer": 2,
+    "explanation": "之子于歸指女子出嫁。"
+  },
+  {
+    "id": 8,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻感情和諧，且含有「珠、玉」比喻匹配之意？",
+    "options": ["珠聯璧合", "郎才女貌", "天造地設", "相敬如賓"],
+    "answer": 0,
+    "explanation": "珠聯璧合祝賀新婚夫妻有如珠、玉般匹配。"
+  },
+  {
+    "id": 9,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭常用來祝賀夫婦子孫繁盛？",
+    "options": ["瓜瓞綿綿", "君子好逑", "連理交枝", "天作之合"],
+    "answer": 0,
+    "explanation": "瓜瓞綿綿祝賀夫婦子孫繁盛，瓞為小瓜。"
+  },
+  {
+    "id": 10,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "「雀屏妙選」的典故與下列哪一個題辭意義相近，皆用於嫁女？",
+    "options": ["妙選東床", "宜室宜家", "燕燕于飛", "桃夭及時"],
+    "answer": 0,
+    "explanation": "雀屏妙選與妙選東床皆指選到好女婿。"
+  },
+  {
+    "id": 11,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容男女雙方才貌相當，非常相配？",
+    "options": ["郎才女貌", "琴瑟和鳴", "鳳凰于飛", "永浴愛河"],
+    "answer": 0,
+    "explanation": "郎才女貌形容男女雙方很相配。"
+  },
+  {
+    "id": 12,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "祝賀他人「生女兒」，下列哪一個題辭是正確的？",
+    "options": ["添丁之喜", "喜得寧馨", "弄瓦之喜", "天賜石麟"],
+    "answer": 2,
+    "explanation": "弄瓦之喜指生女；添丁、寧馨、石麟多指生男。"
+  },
+  {
+    "id": 13,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子能帶給夫家和諧美滿的生活？",
+    "options": ["宜室宜家", "摽梅迨吉", "桃夭及時", "之子于歸"],
+    "answer": 0,
+    "explanation": "宜室宜家指女子能帶給夫家和諧美滿的生活。"
+  },
+  {
+    "id": 14,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭比喻婚姻美滿、感情和睦的夫婦？",
+    "options": ["神仙眷屬", "花好月圓", "天作之合", "百年好合"],
+    "answer": 0,
+    "explanation": "神仙眷屬比喻婚姻美滿、感情和睦的夫婦。"
+  },
+  {
+    "id": 15,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "古時稱訂婚為「文定」，故祝賀訂婚常用哪一個題辭？",
+    "options": ["文定之喜", "鳳凰于飛", "永結同心", "佳偶天成"],
+    "answer": 0,
+    "explanation": "文定之喜指訂婚。"
+  },
+  {
+    "id": 16,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子已到了結婚年齡，等待良辰吉日？",
+    "options": ["摽梅迨吉", "燕燕于飛", "宜室宜家", "妙選東床"],
+    "answer": 0,
+    "explanation": "摽梅迨吉形容女子已到了結婚年齡。"
+  },
+  {
+    "id": 17,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻情感和諧融洽，如同樂器合奏？",
+    "options": ["琴瑟和鳴", "相敬如賓", "心心相印", "連理交枝"],
+    "answer": 0,
+    "explanation": "琴瑟和鳴比喻夫妻情感和諧融洽。"
+  },
+  {
+    "id": 18,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭比喻結成夫妻，兩棵樹的枝葉連生在一起？",
+    "options": ["連理交枝", "天造地設", "佳偶天成", "永結同心"],
+    "answer": 0,
+    "explanation": "連理交枝比喻結成夫妻。"
+  },
+  {
+    "id": 19,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭常用於祝賀新婚，比喻美好圓滿的結局？",
+    "options": ["花好月圓", "神仙眷屬", "郎才女貌", "相敬如賓"],
+    "answer": 0,
+    "explanation": "花好月圓比喻美好圓滿。"
+  },
+  {
+    "id": 20,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀他人喜獲聰穎出眾的兒子？",
+    "options": ["喜獲麟兒", "明珠入掌", "弄瓦徵祥", "喜獲千金"],
+    "answer": 0,
+    "explanation": "喜獲麟兒指聰穎異常的嬰孩。"
+  },
+  {
+    "id": 21,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容婚姻是天意將雙方拉攏在一起？",
+    "options": ["天作之合", "佳偶天成", "永結同心", "鳳凰于飛"],
+    "answer": 0,
+    "explanation": "天作之合指婚姻是天意將雙方拉攏在一起。"
+  },
+  {
+    "id": 22,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容男女雙方彼此配合得自然得體？",
+    "options": ["天造地設", "永浴愛河", "白頭偕老", "相敬如賓"],
+    "answer": 0,
+    "explanation": "天造地設形容人或事物彼此配合得自然得體。"
+  },
+  {
+    "id": 23,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻互敬互愛？",
+    "options": ["相敬如賓", "心心相印", "永結同心", "神仙眷屬"],
+    "answer": 0,
+    "explanation": "相敬如賓祝賀夫妻互敬互愛。"
+  },
+  {
+    "id": 24,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀新婚夫妻感情長久不變？",
+    "options": ["百年好合", "心心相印", "鳳凰于飛", "佳偶天成"],
+    "answer": 0,
+    "explanation": "百年好合祝人夫妻感情長久不變。"
+  },
+  {
+    "id": 25,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭指心意不用說出，即可互相了解？",
+    "options": ["心心相印", "相敬如賓", "永結同心", "琴瑟和鳴"],
+    "answer": 0,
+    "explanation": "心心相印指彼此的心意不用說出，就可以互相了解。"
+  },
+  {
+    "id": 26,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容燕子成雙結伴地飛翔，後世常用來比喻女子出嫁，並作為婚嫁賀辭？",
+    "options": ["燕燕于飛", "桃夭及時", "宜室宜家", "摽梅迨吉"],
+    "answer": 0,
+    "explanation": "這首詩是中國文學史上著名的送別詩，因詩中有「之子于歸」（這位女子要出嫁了）的句子，後人便將「燕燕于飛」引申為祝賀女子出嫁的題辭"
+  },
+  {
+    "id": 27,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生男，且形容孩子聰穎？",
+    "options": ["天賜石麟", "弄瓦之喜", "明珠入掌", "喜獲千金"],
+    "answer": 0,
+    "explanation": "天賜石麟稱讚他人的兒子聰穎出眾。"
+  },
+  {
+    "id": 28,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容男女已到盛年，要及時嫁娶？",
+    "options": ["桃夭及時", "之子于歸", "宜室宜家", "燕燕于飛"],
+    "answer": 0,
+    "explanation": "桃夭及時形容男女已到盛年，要及時嫁娶。"
+  },
+  {
+    "id": 29,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻和睦，如鳳凰相伴而飛？",
+    "options": ["鳳凰于飛", "琴瑟和鳴", "鶼鰈情深", "珠聯璧合"],
+    "answer": 0,
+    "explanation": "鳳凰于飛後比喻夫妻和睦。"
+  },
+  {
+    "id": 30,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭常用於祝賀新婚，意思是一對美好的夫妻就像上天安排撮合的一樣，形容男女雙方非常般配？",
+    "options": ["佳偶天成", "百年好合", "永浴愛河", "心心相印"],
+    "answer": 0,
+    "explanation": "佳偶天成指美好的匹配，乃是天然生成。"
+  },
+  {
+    "id": 31,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭常用於祝賀生女？",
+    "options": ["弄瓦徵祥", "添丁之喜", "弄璋之喜", "天賜石麟"],
+    "answer": 0,
+    "explanation": "弄瓦徵祥指生女，與弄瓦之喜同義。"
+  },
+  {
+    "id": 32,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻感情和諧，如鸞鳥、鳳凰相互應和？",
+    "options": ["鸞鳳和鳴", "琴瑟和鳴", "鶼鰈情深", "鳳凰于飛"],
+    "answer": 0,
+    "explanation": "鸞鳳和鳴比喻夫妻感情和諧。"
+  },
+  {
+    "id": 33,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀新婚夫妻永遠沐浴在愛情的滋潤裡？",
+    "options": ["永浴愛河", "百年好合", "永結同心", "神仙眷屬"],
+    "answer": 0,
+    "explanation": "永浴愛河祝福有情人永遠沐浴在愛情的滋潤裡。"
+  },
+  {
+    "id": 34,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子出嫁，為出嫁之喜？",
+    "options": ["于歸之喜", "文定之喜", "添丁之喜", "弄瓦之喜"],
+    "answer": 0,
+    "explanation": "于歸之喜指女子出嫁。歸：古代稱女子出嫁為「歸」，意指女子以夫家為最終的歸宿。"
+  },
+  {
+    "id": 35,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生女，且形容女孩長大後會很漂亮？",
+    "options": ["彩鳳新雛", "明珠入掌", "弄瓦之喜", "喜獲千金"],
+    "answer": 0,
+    "explanation": "彩鳳新雛稱讚女孩長大後會很漂亮。"
+  },
+  {
+    "id": 36,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容婚姻乃前世宿緣？",
+    "options": ["緣訂三生", "締結良緣", "白首成約", "文定吉祥"],
+    "answer": 0,
+    "explanation": "緣訂三生指婚姻乃前世宿緣。"
+  },
+  {
+    "id": 37,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思是指有才德、品格高尚的男子，都想追求這樣美好的女子作為配偶？",
+    "options": ["君子好逑", "郎才女貌", "珠聯璧合", "佳偶天成"],
+    "answer": 0,
+    "explanation": "君子好逑用來讚美女子品貌雙全，值得優秀的男子追求。好：讀音 ㄏㄠˇ，美好、善良的意思。逑：指配偶、伴侶。"
+  },
+  {
+    "id": 38,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭指祝賀生男？",
+    "options": ["添丁之喜", "弄瓦徵祥", "明珠入掌", "喜獲千金"],
+    "answer": 0,
+    "explanation": "添丁之喜賀人生兒子。"
+  },
+  {
+    "id": 39,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀新婚夫妻心永遠連結在一起？",
+    "options": ["永結同心", "百年好合", "永浴愛河", "心心相印"],
+    "answer": 0,
+    "explanation": "永結同心指心永遠連結在一起。"
+  },
+  {
+    "id": 40,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子出嫁，為出嫁之意？",
+    "options": ["之子于歸", "桃夭及時", "摽梅迨吉", "宜室宜家"],
+    "answer": 0,
+    "explanation": "之子于歸:意思是這位女子要出嫁了。之：指示代名詞，這、這個。子：指女子。于：語助詞，無實義。歸：古代稱女子出嫁為「歸」，意指女子出嫁後以夫家為最終的歸宿。"
+  },
+  {
+    "id": 41,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生女？",
+    "options": ["喜獲千金", "弄璋之喜", "添丁之喜", "天賜石麟"],
+    "answer": 0,
+    "explanation": "喜獲千金尊稱他人的女兒。"
+  },
+  {
+    "id": 42,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容婚姻乃前世宿緣，與緣訂三生同義？",
+    "options": ["緣結三生", "締結良緣", "白首成約", "文定之喜"],
+    "answer": 0,
+    "explanation": "緣結三生：意思是男女雙方的姻緣是經過前世、今生、來世三輩子修來的深厚緣分。緣結三生與緣訂三生同義。"
+  },
+  {
+    "id": 43,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思是祝賀訂婚儀式順利、吉祥如意，是專用於訂婚（文定）場合的賀辭？",
+    "options": ["文定吉祥", "弄璋之喜", "緣訂三生", "天作之合"],
+    "answer": 0,
+    "explanation": "文定吉祥：指訂婚吉利。文定：古代婚禮「六禮」中的「納徵」（男方送聘禮給女方以確定婚約），後世便以「文定」作為訂婚的代稱。"
+  },
+  {
+    "id": 44,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思是女子正值青春年華、容貌美好之際，趁著好時節出嫁，是專用於祝賀女子出嫁（女方）的婚嫁賀辭？",
+    "options": ["于歸之喜", "燕燕于飛", "桃夭及時", "花好月圓"],
+    "answer": 2,
+    "explanation": "桃夭及時：古代多在春季桃花盛開時舉行婚禮。桃夭：指年輕茂盛、花開正豔的桃樹，用來比喻妙齡美貌的女子。及時：正逢好時節、適逢其時（指女子在最美好的適婚年齡出嫁）。"
+  },
+  {
+    "id": 45,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生男，且稱讚孩子俊秀美好？",
+    "options": ["喜得寧馨", "宜室宜家", "弄瓦之喜", "喜獲千金"],
+    "answer": 0,
+    "explanation": "喜得寧馨：稱讚他人孩子俊秀美好。寧馨：為「寧馨兒」的簡稱。「寧馨」原為魏晉六朝時期的俗語，意思是「這樣、如此」。"
+  },
+  {
+    "id": 46,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思是男女雙方結合，成就一段美好的姻緣？",
+    "options": ["締結良緣", "君子好逑", "桃夭及時", "連理交枝"],
+    "answer": 0,
+    "explanation": "締結良緣：指締結美好姻緣。締結：互相結合、訂立關係或契約（此處指訂立婚約、結為夫妻）。良緣：美好、圓滿的姻緣。"
+  },
+  {
+    "id": 47,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭是形容夫妻恩愛到老，常用於祝賀新婚？",
+    "options": ["白頭偕老", "相敬如賓", "花好月圓", "神仙眷屬"],
+    "answer": 0,
+    "explanation": "白頭偕老形容夫妻恩愛到老。"
+  },
+  {
+    "id": 48,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子出嫁，適合用於嫁女？",
+    "options": ["桃灼呈祥", "熊夢徵祥", "郎才女貌", "添丁之喜"],
+    "answer": 0,
+    "explanation": "桃灼呈祥與桃夭及時同義，意思是女子正值青春年華、容貌如盛開的桃花般鮮豔美麗，趁著好時節出嫁並帶來吉祥之兆。"
+  },
+  {
+    "id": 49,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生女？",
+    "options": ["弄瓦徵祥", "弄璋之喜", "添丁之喜", "喜獲麟兒"],
+    "answer": 0,
+    "explanation": "弄瓦徵祥指生女。"
+  },
+  {
+    "id": 50,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻情感和諧？",
+    "options": ["鶼鰈情深", "緣訂三生", "妙選東床", "鳳振高岡"],
+    "answer": 0,
+    "explanation": "鶼鰈情深祝夫妻情愛深厚。鶼（ㄐㄧㄢ）：傳說中的比翼鳥。鰈（ㄉㄧㄝˊ）：比目魚，兩隻眼睛長在同一側。"
+  },
+  {
+    "id": 51,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思是像神仙一樣超凡脫俗、恩愛和睦的夫妻，用來形容男女雙方非常般配，婚姻生活幸福美滿？",
+    "options": ["神仙眷屬", "佳偶天成", "天作之合", "百年好合"],
+    "answer": 0,
+    "explanation": "神仙：指超脫塵世、逍遙自在的仙人。眷屬：家屬、親屬，此處特指夫妻、配偶。"
+  },
+  {
+    "id": 52,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生男？",
+    "options": ["弄璋之喜", "弄瓦之喜", "喜獲千金", "明珠入掌"],
+    "answer": 0,
+    "explanation": "弄璋之喜指生男。"
+  },
+  {
+    "id": 53,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子出嫁，為出嫁之意？",
+    "options": ["之子于歸", "鳳凰于飛", "瓜瓞綿綿", "永浴愛河"],
+    "answer": 0,
+    "explanation": "之子于歸指女子出嫁。"
+  },
+  {
+    "id": 54,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻和睦？",
+    "options": ["同床異夢", "琴瑟和鳴", "貌合神離", "白首成約"],
+    "answer": 1,
+    "explanation": "琴瑟和鳴比喻夫妻和睦。琴、瑟：皆為中國古代的弦樂器。「琴」有五弦（後增至七弦），「瑟」通常有二十五弦，兩者合奏時音色和諧優美。"
+  },
+  {
+    "id": 55,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生女？",
+    "options": ["明珠入掌", "弄璋之喜", "添丁之喜", "喜獲麟兒"],
+    "answer": 0,
+    "explanation": "明珠入掌指生女。"
+  },
+  {
+    "id": 56,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭意思常用來讚美或祝福夫妻相處之道的成語？",
+    "options": ["締結良緣", "相敬如賓", "白首成約", "文定之喜"],
+    "answer": 1,
+    "explanation": "相敬如賓：是夫妻之間互相尊重、彼此以禮相待，就像對待尊敬的賓客一樣。相敬：互相尊敬、禮貌相待。如賓：像對待貴賓一樣。"
+  },
+  {
+    "id": 57,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀訂婚？",
+    "options": ["文定之喜", "舉案齊眉", "神仙眷侶", "勞燕分飛"],
+    "answer": 0,
+    "explanation": "文定之喜指訂婚。"
+  },
+  {
+    "id": 58,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容女子出嫁，適合用於嫁女？",
+    "options": ["摽梅迨吉", "天造地設", "文定之喜", "明珠入掌"],
+    "answer": 0,
+    "explanation": "摽梅迨吉形容女子已到了結婚年齡。摽（ㄆㄧㄠˇ）：掉落、打落。迨（ㄉㄞˋ）：及、趁著。"
+  },
+  {
+    "id": 59,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭祝賀生男？",
+    "options": ["喜獲麟兒", "弄瓦之喜", "喜獲千金", "明珠入掌"],
+    "answer": 0,
+    "explanation": "喜獲麟兒指生男。"
+  },
+  {
+    "id": 60,
+    "unit": 1,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻和睦？",
+    "options": ["鸞鳳和鳴", "佳偶天成", "明珠入掌", "福祿鴛鴦"],
+    "answer": 0,
+    "explanation": "鸞鳳和鳴比喻夫妻感情和諧。"
+  },
+  {
+    "id": 1,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合用來祝賀他人生下雙胞胎？",
+    "options": ["雙芝競秀", "湯餅誌喜", "齒德俱尊", "彌月誌喜"],
+    "answer": 0,
+    "explanation": "雙芝競秀用以祝賀生雙胞胎，芝為瑞草，競秀指互相比美。"
+  },
+  {
+    "id": 2,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭是用來祝賀小孩滿月的？",
+    "options": ["玉樹聯芬", "彌月誌喜", "南極星輝", "椿萱並茂"],
+    "answer": 1,
+    "explanation": "彌月誌喜指慶祝嬰兒滿月。"
+  },
+  {
+    "id": 3,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀男性長輩，且含有「父親」代稱之意？",
+    "options": ["樹茂椿庭", "北堂萱茂", "慈竹長青", "福如東海"],
+    "answer": 0,
+    "explanation": "椿庭為父親的代稱，椿為長壽之樹。"
+  },
+  {
+    "id": 4,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合用來祝賀女性長輩，且以「忘憂草」比喻母親？",
+    "options": ["北堂萱茂", "寶婺星輝", "瑤池春永", "松鶴延齡"],
+    "answer": 0,
+    "explanation": "北堂借指母親，萱為忘憂草。"
+  },
+  {
+    "id": 5,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "若要祝賀父母雙親皆健在，下列哪一個題辭最為合適？",
+    "options": ["椿萱並茂", "齒德俱尊", "松柏長青", "福祿鴛鴦"],
+    "answer": 0,
+    "explanation": "椿萱並茂比喻父母都健在。"
+  },
+  {
+    "id": 6,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀生雙胞胎，且以「玉樹」形容材質美好？",
+    "options": ["玉樹聯芬", "雙芝競秀", "湯餅誌喜", "彌月誌喜"],
+    "answer": 0,
+    "explanation": "玉樹聯芬賀生雙胞胎。"
+  },
+  {
+    "id": 7,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "「湯餅誌喜」中的「湯餅」在古代是指什麼場合？",
+    "options": ["滿月酒席", "雙胞胎出生", "長輩生日", "父母壽辰"],
+    "answer": 0,
+    "explanation": "湯餅原指小孩出生三日之宴，今用以稱滿月酒席。"
+  },
+  {
+    "id": 8,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀男性長輩，且運用了「南極星」典故？",
+    "options": ["南極星輝", "齒德俱尊", "樹茂椿庭", "社結香山"],
+    "answer": 0,
+    "explanation": "南極星輝祝福男性長輩如南極星般吉祥長壽。"
+  },
+  {
+    "id": 9,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀女性長輩，且以「慈竹」比喻母子相依？",
+    "options": ["慈竹長青", "北堂萱茂", "寶婺星輝", "果獻蟠桃"],
+    "answer": 0,
+    "explanation": "慈竹長青以竹叢護主幹比喻母子相依。"
+  },
+  {
+    "id": 10,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀夫妻雙壽，且比喻夫婦二人？",
+    "options": ["雙星並輝", "齒德俱尊", "樹茂椿庭", "郎才女貌"],
+    "answer": 0,
+    "explanation": "雙星並輝以牽牛織女比喻夫婦二人。"
+  },
+  {
+    "id": 11,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀男性長輩，形容德業有成？",
+    "options": ["齒德俱尊", "南極星輝", "樹茂椿庭", "社結香山"],
+    "answer": 0,
+    "explanation": "齒德俱尊指不但年紀大，且德業有成。"
+  },
+  {
+    "id": 12,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀女性長輩，且借用西王母的仙桃？",
+    "options": ["果獻蟠桃", "瑤池春永", "寶婺星輝", "慈竹長青"],
+    "answer": 0,
+    "explanation": "果獻蟠桃借西王母仙桃祝壽。"
+  },
+  {
+    "id": 13,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭形容夫妻結盟如金石般堅固，適合祝賀雙壽？",
+    "options": ["金石同堅", "福祿鴛鴦", "椿萱並茂", "雙星並輝"],
+    "answer": 0,
+    "explanation": "金石同堅形容夫妻結盟堅固。"
+  },
+  {
+    "id": 14,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭男女皆可適用，且以「松鶴」為象徵？",
+    "options": ["松鶴延齡", "福如東海", "壽比南山", "松柏長青"],
+    "answer": 0,
+    "explanation": "松鶴延齡以松鶴為長壽象徵。"
+  },
+  {
+    "id": 15,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀女性長輩，且以「瑤池」為典故？",
+    "options": ["瑤池春永", "寶婺星輝", "果獻蟠桃", "北堂萱茂"],
+    "answer": 0,
+    "explanation": "瑤池春永指西王母所住之處。"
+  },
+  {
+    "id": 16,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀男性長輩，且引用白居易之典故？",
+    "options": ["社結香山", "樹茂椿庭", "齒德俱尊", "南極星輝"],
+    "answer": 0,
+    "explanation": "社結香山指白居易與友人談禪詠古之長壽典故。"
+  },
+  {
+    "id": 17,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭男女皆可適用，且祝人福氣如東海？",
+    "options": ["福如東海", "壽比南山", "松柏長青", "松鶴延齡"],
+    "answer": 0,
+    "explanation": "福如東海祝人福多如東海。"
+  },
+  {
+    "id": 18,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀夫妻雙壽，且以「鴛鴦」比喻夫婦？",
+    "options": ["福祿鴛鴦", "雙星並輝", "金石同堅", "椿萱並茂"],
+    "answer": 0,
+    "explanation": "福祿鴛鴦中鴛鴦比喻夫婦。"
+  },
+  {
+    "id": 19,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭男女皆可適用，且以「松柏」為長壽象徵？",
+    "options": ["松柏長青", "壽比南山", "福如東海", "松鶴延齡"],
+    "answer": 0,
+    "explanation": "松柏長青比喻壽如松柏之長青不衰。"
+  },
+  {
+    "id": 20,
+    "unit": 2,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀女性長輩，且以「寶婺星」讚頌？",
+    "options": ["寶婺星輝", "瑤池春永", "果獻蟠桃", "慈竹長青"],
+    "answer": 0,
+    "explanation": "寶婺星輝讚誦婦女如星般光輝燦爛。"
+  },
+  {
+    "id": 1,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合祝賀商店開業，形容其擅長發財致富？",
+    "options": ["生財有道", "杏林之光", "里仁為美", "賓至如歸"],
+    "answer": 0,
+    "explanation": "生財有道形容擅長發財致富，道指方法。"
+  },
+  {
+    "id": 2,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "下列哪一個題辭適合用於祝賀商店開業，且以「陶朱」比喻鴻圖大展？",
+    "options": ["業紹陶朱", "貨財廣殖", "萬商雲集", "鴻圖大展"],
+    "answer": 0,
+    "explanation": "業紹陶朱意指事業能繼承陶朱公（范蠡）般鴻圖大展。"
+  },
+  {
+    "id": 3,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容商業十分發達，成千上萬的商人聚集，適合用於商店開業的是？",
+    "options": ["萬商雲集", "鴻圖大展", "生財有道", "貨財廣殖"],
+    "answer": 0,
+    "explanation": "萬商雲集形容商業十分發達。"
+  },
+  {
+    "id": 4,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀人家得以發展遠大的志向或計畫，商店開業最常用的是？",
+    "options": ["鴻圖大展", "業紹陶朱", "萬商雲集", "生財有道"],
+    "answer": 0,
+    "explanation": "鴻圖大展祝賀人家得以發展遠大的志向或計畫。"
+  },
+  {
+    "id": 5,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容人善於經營，財物資產普遍孳增，適合用於商店開業的是？",
+    "options": ["貨財廣殖", "業紹陶朱", "萬商雲集", "生財有道"],
+    "answer": 0,
+    "explanation": "貨財廣殖形容其人善於經營，財物資產普遍孳增。"
+  },
+  {
+    "id": 6,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "適合祝賀飯店旅館，形容招待親切，使客人如同回到家裡一樣的是？",
+    "options": ["賓至如歸", "近悅遠來", "貴客盈門", "賓主盡歡"],
+    "answer": 0,
+    "explanation": "賓至如歸形容招待親切，使客人如同回到家裡一樣舒適。"
+  },
+  {
+    "id": 7,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀飯店旅館，形容鄰近的人因得到好處而高興，遠方的人也聞風前來的是？",
+    "options": ["近悅遠來", "貴客盈門", "高軒蒞止", "賓主盡歡"],
+    "answer": 0,
+    "explanation": "近悅遠來形容鄰近的人與遠方的人都聞風前來捧場。"
+  },
+  {
+    "id": 8,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀飯店旅館，形容來的貴賓很多，門庭若市的是？",
+    "options": ["貴客盈門", "高軒蒞止", "賓至如歸", "賓主盡歡"],
+    "answer": 0,
+    "explanation": "貴客盈門形容來的貴賓多，盈門指充滿門庭。"
+  },
+  {
+    "id": 9,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀飯店旅館，尊稱貴客蒞臨，且「高軒」指車子的是？",
+    "options": ["高軒蒞止", "近悅遠來", "貴客盈門", "賓主盡歡"],
+    "answer": 0,
+    "explanation": "高軒蒞止比喻貴客蒞臨，高軒為尊稱他人的車子。"
+  },
+  {
+    "id": 10,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀飯店旅館，形容主客間相聚融洽，都能盡興的是？",
+    "options": ["賓主盡歡", "賓至如歸", "近悅遠來", "高軒蒞止"],
+    "answer": 0,
+    "explanation": "賓主盡歡形容主客間相聚融洽，都能盡興、歡愉。"
+  },
+  {
+    "id": 11,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "稱頌醫生醫術精湛、醫德高尚，且「杏林」為代稱的是？",
+    "options": ["杏林之光", "華佗再世", "妙手回春", "仁心仁術"],
+    "answer": 0,
+    "explanation": "杏林之光稱頌醫生醫術精湛、醫德高尚。"
+  },
+  {
+    "id": 12,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容醫生醫術高明，如同哪位名醫再度來到人世？",
+    "options": ["華佗再世", "杏林之光", "妙手回春", "仁心仁術"],
+    "answer": 0,
+    "explanation": "華佗再世形容醫術高明，如同華佗再度來到人世。"
+  },
+  {
+    "id": 13,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "比喻將快死的人救活，稱讚醫生醫術高明的是？",
+    "options": ["妙手回春", "仁心仁術", "杏林之光", "懸壺濟世"],
+    "answer": 0,
+    "explanation": "妙手回春比喻將快死的人救活，回春指使春天重返。"
+  },
+  {
+    "id": 14,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "稱揚醫生心地善良、醫術高明，最常用的題辭是？",
+    "options": ["仁心仁術", "懸壺濟世", "華佗再世", "妙手回春"],
+    "answer": 0,
+    "explanation": "仁心仁術稱揚醫生心地善良、醫術高明。"
+  },
+  {
+    "id": 15,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "代稱行醫救人，且「懸壺」為掛牌行醫之意的是？",
+    "options": ["懸壺濟世", "杏林之光", "仁心仁術", "妙手回春"],
+    "answer": 0,
+    "explanation": "懸壺濟世代稱行醫救人，懸壺指掛牌行醫。"
+  },
+  {
+    "id": 16,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "用於對人文學著作，形容文學著作極受世人重視的是？",
+    "options": ["名山事業", "斯文在茲", "功垂教化", "坐擁百城"],
+    "answer": 0,
+    "explanation": "名山事業形容文學著作極受世人重視。"
+  },
+  {
+    "id": 17,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "用於書局，形容其對文化事業的貢獻極大，且「斯文」指儒士的是？",
+    "options": ["斯文在茲", "名山事業", "功垂教化", "坐擁百城"],
+    "answer": 0,
+    "explanation": "斯文在茲形容其對文化事業的貢獻極大。"
+  },
+  {
+    "id": 18,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容書局對社會教育殊有功勞的是？",
+    "options": ["功垂教化", "名山事業", "斯文在茲", "坐擁百城"],
+    "answer": 0,
+    "explanation": "功垂教化形容其對社會教育殊有功勞。"
+  },
+  {
+    "id": 19,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容書籍種類極多，勝似管理一百座城的是？",
+    "options": ["坐擁百城", "名山事業", "斯文在茲", "功垂教化"],
+    "answer": 0,
+    "explanation": "坐擁百城形容書籍種類極多。"
+  },
+  {
+    "id": 20,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "祝賀人遷居，且「里」指居住，意指選擇有仁風的地方是？",
+    "options": ["里仁為美", "喬遷誌喜", "孟母遺風", "鳯振高岡"],
+    "answer": 0,
+    "explanation": "里仁為美指選擇住處應挑有仁風的地方。"
+  },
+  {
+    "id": 21,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "賀人遷居或官職升遷，且「喬遷」指鳥由低處遷往高處的是？",
+    "options": ["喬遷誌喜", "里仁為美", "孟母遺風", "鳯鳳于飛"],
+    "answer": 0,
+    "explanation": "喬遷誌喜賀人遷居或官職升遷。"
+  },
+  {
+    "id": 22,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容人喬遷，且引用孟母三遷典故的是？",
+    "options": ["孟母遺風", "里仁為美", "喬遷誌喜", "鳯振高岡"],
+    "answer": 0,
+    "explanation": "孟母遺風形容人喬遷，乃為了幫孟子找到適當的居所。"
+  },
+  {
+    "id": 23,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容新居環境宜人，且指高尚之人定居到風俗高尚的地方是？",
+    "options": ["鳯振高岡", "斯文在茲", "坐擁百城", "堂構更新"],
+    "answer": 0,
+    "explanation": "鳯振高岡形容其新居環境宜人。"
+  },
+  {
+    "id": 24,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "形容新居裝飾華麗，且「輪」指高大、「奐」指華麗鮮明的是？",
+    "options": ["美輪美奐", "堂構更新", "名山事業", "里仁為美"],
+    "answer": 0,
+    "explanation": "美輪美奐形容新居裝飾極為華麗。"
+  },
+  {
+    "id": 25,
+    "unit": 3,
+    "category": "vocabulary",
+    "question": "建築物換了新貌，或換了新的建築物，適合用於新居落成的是？",
+    "options": ["堂構更新", "鳯振高岡", "社結香山", "名山事業"],
+    "answer": 0,
+    "explanation": "堂構更新指建築物換了新貌。"
+  }
+]
+
+
